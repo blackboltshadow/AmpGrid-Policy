@@ -19,7 +19,7 @@
 <body>
 <main>
 <h1>AmpGrid</h1>
-<p class="meta">BlackBoltShadow · obowiązuje od / effective from: 2026-12-09</p>
+<p class="meta">BlackBoltShadow · obowiązuje od / effective from: 2026-12-17</p>
 <nav><a href="#pl">Polski</a> · <a href="#en">English</a> · <a href="usuwanie-danych/">Usuwanie danych / Data deletion</a></nav>
 
 <section id="pl" lang="pl">
@@ -37,13 +37,14 @@
   <li>własne poziomy z kreatora i poziomy zaimportowane od innych graczy (z podpisem ich autora, jeśli go dodał, i najkrótszym znanym czasem przejścia),</li>
   <li>dziennik rekordów ruchów: gdy przejdziesz poziom w mniejszej liczbie ruchów niż zapisane minimum, gra zapisuje poziom, stare i nowe minimum oraz kolejność Twoich ruchów (służy do poprawiania poziomów). Ten dziennik zostaje tylko na urządzeniu i nie trafia do kopii w chmurze.</li>
   <li>dziennik czasów gry: przy każdym podejściu do planszy gra zapisuje tryb gry, oznaczenie planszy i jej rozmiar, wynik (wygrana, porażka, wyjście), czas gry, liczbę ruchów i wcześniejszych nieudanych podejść, użycie ekstrasów oraz datę i godzinę (służy do dobrania czasu na plansze). Ten dziennik zostaje tylko na urządzeniu i nie trafia do kopii w chmurze.</li>
+  <li>statystyki poziomów: dla każdej planszy liczba prób (podejść z co najmniej jednym ruchem), wygranych, porażek i wyjść, łączny czas aktywny i całkowity, najlepszy czas i najmniejsza liczba ruchów, historia poprawy rekordu, pierwsza i ostatnia gra oraz losowy identyfikator instalacji (nie jest powiązany z Tobą ani z kontem). Statystyki są liczone z dziennika czasów gry i usuwa się je razem z pozostałymi danymi.</li>
 </ul>
 <p>Nazwa gracza służy też jako podpis przy poziomach, które udostępniasz. Te dane nie są wysyłane do nas. Opuszczają urządzenie tylko jako kopia w chmurze Gier Google Play (sekcja niżej) albo wtedy, gdy sam udostępnisz poziom. Wszystkie dane usuniesz w grze przyciskiem „Usuń wszystkie dane” (Ustawienia → Dane i prywatność), który może usunąć też kopię w chmurze. Bez kopii w chmurze usunięcie danych w grze, usunięcie gry lub wyczyszczenie jej danych w ustawieniach systemu usuwa je trwale.</p>
 
 <h3>Gry Google Play i kopia w chmurze</h3>
 <p>Gry Google Play to usługa Google. Jeśli na telefonie jesteś zalogowany do Gier Google Play, usługa może zalogować Cię w grze automatycznie przy jej starcie. Przy pierwszym uruchomieniu gra pyta, czy połączyć ją z kontem Google w Grach Google Play („Połącz z kontem Google” albo „Nie teraz”), a po połączeniu, czy włączyć automatyczną kopię w chmurze („Włącz kopię w chmurze” albo „Nie, dziękuję”). Jeśli wybierzesz „Nie teraz”, gra nie łączy się z kontem. Możesz też zalogować się w grze później: Ustawienia → Kopia w chmurze. Gdy jesteś zalogowany:</p>
 <ul>
-  <li>przy włączonym przełączniku „Automatyczna kopia” (ustawiasz go odpowiedzią przy pierwszym uruchomieniu albo w Ustawieniach → Kopia w chmurze; bez odpowiedzi jest włączony) po każdej zmianie (np. ukończeniu poziomu, zmianie profilu, nowym rekordzie, zapisaniu własnego poziomu, zmianie ustawień) gra wysyła na Twoje konto Gier Google Play kopię zawierającą: postęp w grze, cały profil gracza (nazwę, awatar, tytuł, osiągnięcia, statystyki i rekordy, w tym rekord „Na czas”), ustawienia, własne i zaimportowane poziomy oraz nazwę modelu telefonu i datę zapisu,</li>
+  <li>przy włączonym przełączniku „Automatyczna kopia” (ustawiasz go odpowiedzią przy pierwszym uruchomieniu albo w Ustawieniach → Kopia w chmurze; bez odpowiedzi jest włączony) po każdej zmianie (np. ukończeniu poziomu, zmianie profilu, nowym rekordzie, zapisaniu własnego poziomu, zmianie ustawień) gra wysyła na Twoje konto Gier Google Play kopię zawierającą: postęp w grze, cały profil gracza (nazwę, awatar, tytuł, osiągnięcia, statystyki i rekordy, w tym rekord „Na czas”), ustawienia, własne i zaimportowane poziomy, podsumowanie statystyk poziomów (jeśli zmieści się w limicie miejsca na kopię; przy braku miejsca gra pomija je jako pierwsze) oraz nazwę modelu telefonu i datę zapisu,</li>
   <li>przyciskiem „Zapisz kopię teraz” wyślesz kopię od razu; po wyłączeniu automatycznej kopii gra wysyła ją tylko po naciśnięciu tego przycisku,</li>
   <li>gra nie zastępuje sama kopii, która ma więcej postępu niż telefon; o tym decydujesz Ty,</li>
   <li>gra nigdy nie pobiera kopii automatycznie; dane na telefonie zastępuje kopią z chmury tylko po naciśnięciu „Przywróć z chmury” i potwierdzeniu albo po wybraniu „Zachowaj z chmury” w oknie „Który zapis zachować?”, które gra pokazuje po zalogowaniu, gdy kopia w chmurze różni się od zapisu na telefonie,</li>
@@ -56,7 +57,7 @@
 <h3>Czego gra nie robi</h3>
 <ul>
   <li>nie wymaga konta; logowanie do Gier Google Play jest dobrowolne i potrzebne tylko do kopii w chmurze,</li>
-  <li>nie wysyła niczego do nas ani na żadne inne serwery poza Grami Google Play,</li>
+  <li>nie wysyła niczego do nas ani na żadne inne serwery poza Grami Google Play (statystyki trafiają do nas tylko wtedy, gdy sam je wyślesz, sekcja „Eksport statystyk poziomów”),</li>
   <li>nie wyświetla reklam,</li>
   <li>nie używa analityki, śledzenia ani identyfikatorów reklamowych,</li>
   <li>nie oferuje zakupów w aplikacji,</li>
@@ -66,6 +67,9 @@
 <h3>Udostępnianie poziomów</h3>
 <p>Na Twoje polecenie („Udostępnij”) gra tworzy kod tekstowy i obraz QR z danymi Twojego poziomu: plansza, nazwa, rozwiązanie, najkrótszy znany czas przejścia oraz podpis autora (nazwa gracza i wybrany tytuł), jeśli go ustawisz. Gra przekazuje je do systemowego okna udostępniania, a Ty wybierasz, komu i czym je wyślesz. Gra sama nigdzie nie wysyła kodu. Nie dodawaj do nazwy gracza ani nazwy poziomu danych, których nie chcesz pokazać innym.</p>
 <p>Kod lub obraz QR otrzymany od innej osoby jest odczytywany na urządzeniu. Obraz nie jest zapisywany; zapisuje się tylko dodany poziom.</p>
+
+<h3>Eksport statystyk poziomów</h3>
+<p>Na ekranie „Statystyki poziomów” (Profil) możesz sam wysłać nam swoje statystyki, żeby pomóc dopracować trudność poziomów. Przycisk „Wyślij mailem” otwiera Twoją aplikację pocztową z gotową wiadomością na adres kwronski03@gmail.com i plikiem JSON w załączniku; wiadomość wysyłasz Ty i możesz ją przed tym zmienić albo porzucić. Przycisk „Udostępnij plik” przekazuje ten sam plik do systemowego okna udostępniania. Plik zawiera statystyki poziomów i listę podejść z dziennika czasów gry, wersję gry, język i losowy identyfikator instalacji. Nie zawiera nazwy gracza, awatara, danych konta ani danych urządzenia. Gra sama niczego nie wysyła. Otrzymane pliki wykorzystujemy tylko do oceny trudności poziomów, a na prośbę wysłaną z tego samego adresu e-mail usuniemy je.</p>
 
 <h3>Uprawnienia</h3>
 <ul>
@@ -107,13 +111,14 @@
   <li>your own levels from the level editor and levels imported from other players (with their author's signature, if they added one, and the shortest known completion time),</li>
   <li>a move record log: when you finish a level in fewer moves than the stored minimum, the game records the level, the old and new minimum, and the order of your moves (used to improve levels). This log stays on your device only and is not part of the cloud copy.</li>
   <li>a play time log: for every attempt at a board the game records the game mode, the board identifier and size, the result (win, loss, quit), the play time, the number of moves and earlier failed attempts, whether extras were used, and the date and time (used to set fair time limits for boards). This log stays on your device only and is not part of the cloud copy.</li>
+  <li>level statistics: for each board the number of attempts (tries with at least one move), wins, losses and quits, total active and total elapsed time, best time and fewest moves, record improvement history, first and last play, plus a random installation identifier (not linked to you or your account). The statistics are calculated from the play time log and are deleted together with the rest of your data.</li>
 </ul>
 <p>Your player name is also used as the signature on levels you share. This data is never sent to us. It leaves your device only as a cloud copy in Google Play Games (see below) or when you share a level yourself. You can delete all data in the game with “Delete all data” (Settings → Data and privacy), which can also delete the cloud copy. Without a cloud copy, deleting data in the game, uninstalling the game or clearing its data in system settings deletes it permanently.</p>
 
 <h3>Google Play Games and cloud copy</h3>
 <p>Google Play Games is a Google service. If you are signed in to Google Play Games on your phone, the service may sign you in to the game automatically when it starts. On first launch the game asks whether to connect it to your Google account in Google Play Games (“Connect Google account” or “Not now”) and, once connected, whether to turn on the automatic cloud copy (“Turn on cloud copy” or “No, thanks”). If you choose “Not now”, the game does not connect to your account. You can also sign in from the game later: Settings → Cloud copy. While you are signed in:</p>
 <ul>
-  <li>with the “Automatic copy” switch on (you set it with your answer on first launch or in Settings → Cloud copy; without an answer it is on), after every change (e.g. finishing a level, editing your profile, setting a new record, saving your own level, changing settings) the game uploads a copy to your Google Play Games account containing: game progress, your whole player profile (name, avatar, title, achievements, statistics and records, including the “Time attack” record), settings, your own and imported levels, plus your phone model name and the save date,</li>
+  <li>with the “Automatic copy” switch on (you set it with your answer on first launch or in Settings → Cloud copy; without an answer it is on), after every change (e.g. finishing a level, editing your profile, setting a new record, saving your own level, changing settings) the game uploads a copy to your Google Play Games account containing: game progress, your whole player profile (name, avatar, title, achievements, statistics and records, including the “Time attack” record), settings, your own and imported levels, a summary of level statistics (if it fits within the copy size limit; when space runs out, the game leaves it out first), plus your phone model name and the save date,</li>
   <li>“Save cloud copy now” uploads the copy right away; with automatic copy off, the game uploads it only when you tap that button,</li>
   <li>the game never replaces a cloud copy that has more progress than your phone by itself; that is your choice,</li>
   <li>the game never downloads a copy automatically; it replaces the data on your phone with the cloud copy only after you tap “Restore from cloud” and confirm, or choose “Keep cloud save” in the “Which save to keep?” window that the game shows after sign-in when the cloud copy differs from the save on your phone,</li>
@@ -126,7 +131,7 @@
 <h3>What the game does not do</h3>
 <ul>
   <li>no account required; signing in to Google Play Games is optional and only needed for the cloud copy,</li>
-  <li>sends nothing to us or to any server other than Google Play Games,</li>
+  <li>sends nothing to us or to any server other than Google Play Games (statistics reach us only if you send them yourself, see “Exporting level statistics”),</li>
   <li>no ads,</li>
   <li>no analytics, tracking or advertising identifiers,</li>
   <li>no in-app purchases,</li>
@@ -136,6 +141,9 @@
 <h3>Sharing levels</h3>
 <p>When you tap “Share”, the game creates a text code and a QR image with your level's data: board, name, solution, the shortest known completion time and the author signature (player name and chosen title), if you set one. The game hands them to the system share sheet, and you choose who receives them and how. The game never sends the code itself. Do not put anything in your player name or level name that you do not want others to see.</p>
 <p>A code or QR image you receive from someone else is read on your device. The image is not stored; only the added level is saved.</p>
+
+<h3>Exporting level statistics</h3>
+<p>On the “Level statistics” screen (Profile) you can send us your statistics yourself to help tune level difficulty. “Send by email” opens your email app with a ready message to kwronski03@gmail.com and a JSON file attached; you send the message yourself and can change or discard it first. “Share file” hands the same file to the system share sheet. The file contains level statistics and the list of attempts from the play time log, the game version, language and a random installation identifier. It does not contain your player name, avatar, account data or device data. The game never sends anything by itself. We use received files only to assess level difficulty and will delete them on request sent from the same email address.</p>
 
 <h3>Permissions</h3>
 <ul>
