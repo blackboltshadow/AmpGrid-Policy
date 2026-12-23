@@ -56,7 +56,7 @@
 <p>Kopię usuniesz przyciskiem „Usuń kopię z chmury” w grze albo w ustawieniach profilu Gier Google Play i konta Google (szczegóły: <a href="usuwanie-danych/">Usuwanie danych</a>). Bez logowania do Gier Google Play kopia w chmurze nie powstaje.</p>
 
 <h3 id="serwer">Funkcje korzystające z naszego serwera</h3>
-<p>Ta sekcja dotyczy wersji gry na Androida nowszych niż 0.0.23, które mają połączenie z serwerem AmpGrid. Wersja 0.0.23 i starsze oraz wersja przeglądarkowa nie wysyłają na serwer żadnych danych z gry. Gra działa bez serwera; korzystasz z niego tylko w funkcjach opisanych niżej. Przesyłane dane są szyfrowane.</p>
+<p>Ta sekcja dotyczy wersji gry na Androida nowszych niż 0.0.23, które mają połączenie z serwerem AmpGrid. Wersja 0.0.23 i starsze nie wysyłają na serwer żadnych danych z gry. Wersja przeglądarkowa korzysta tylko z części tych funkcji (sekcja „Wersja przeglądarkowa”). Gra działa bez serwera; korzystasz z niego tylko w funkcjach opisanych niżej. Przesyłane dane są szyfrowane.</p>
 <p>Do każdego żądania gra dołącza losowy identyfikator instalacji, wersję i wariant gry, platformę i język. Identyfikator nie zawiera Twojej nazwy ani danych konta.</p>
 <h4>Zgłaszanie błędów i pomysłów</h4>
 <p>Zgłoszenie powstaje tylko wtedy, gdy wypełnisz formularz (Ustawienia → „Zgłoś błąd lub pomysł” albo okno pauzy) i naciśniesz „Wyślij”. Otrzymujemy:</p>
@@ -117,10 +117,12 @@
 <p>AmpGrid Web to ta sama gra uruchamiana w przeglądarce, także jako aplikacja dodana do ekranu głównego. Pliki gry pobierasz z naszego serwera (obecnie wersja testowa pod adresem ampgriddev.mikrus.dev). Po pobraniu gra działa w przeglądarce i może działać bez internetu.</p>
 <ul>
   <li>Postęp, profil, ustawienia, własne poziomy i statystyki poziomów (te same dane co w sekcji „Jakie dane zapisuje gra na urządzeniu”) gra zapisuje tylko w pamięci Twojej przeglądarki (IndexedDB), osobno dla każdego adresu strony. Pliki gry przeglądarka przechowuje w swojej pamięci podręcznej, żeby gra działała offline.</li>
-  <li>Gra nie wysyła tych danych na nasz serwer ani nigdzie indziej. Wersja przeglądarkowa nie łączy się z Grami Google Play i nie ma kopii w chmurze, powiadomień ani skanowania QR kamerą.</li>
-  <li>Serwer, z którego pobierasz pliki gry, jak każdy serwer WWW może zapisywać techniczne dane połączenia: adres IP, czas, pobrany plik i rodzaj przeglądarki. Służą one tylko do działania i zabezpieczenia serwera. Nie łączymy ich z danymi z gry, bo gra nic na serwer nie wysyła.</li>
+  <li>Bez Twojego działania gra nie wysyła tych danych. Wersje nowsze niż 0.0.24 łączą się z serwerem AmpGrid tylko wtedy, gdy otwierasz „Poziomy graczy” albo wysyłasz zgłoszenie błędu, pomysłu lub poziomu (oraz gdy ponawiają wysyłkę zgłoszenia, które czeka). Obowiązują wtedy opisy „Zgłaszanie błędów i pomysłów” i „Poziomy graczy” z sekcji <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>, z tą różnicą, że zgłoszenie czeka w pamięci przeglądarki, nie zawiera modelu urządzenia, a gra nie wysyła polubień, przejść, własnych poziomów, statystyk ani wyników.</li>
+  <li>Wersja przeglądarkowa działa jako gość, bez konta. Serwer przyjmuje od gościa ograniczoną liczbę zgłoszeń na dobę i w tym celu trzyma w pamięci roboczej, najdłużej dobę, adres IP i losowy identyfikator instalacji. Adres IP nie trafia do bazy.</li>
+  <li>Wersja przeglądarkowa nie łączy się z Grami Google Play i nie ma kopii w chmurze, powiadomień ani skanowania QR kamerą.</li>
+  <li>Serwer, z którego pobierasz pliki gry, jak każdy serwer WWW może zapisywać techniczne dane połączenia: adres IP, czas, pobrany plik i rodzaj przeglądarki. Służą one tylko do działania i zabezpieczenia serwera. Nie łączymy ich z danymi z gry.</li>
   <li>Dane usuniesz przyciskiem „Usuń wszystkie dane” w grze albo usuwając dane witryny w ustawieniach przeglądarki. Usunięcie danych witryny, odinstalowanie aplikacji z ekranu głównego lub użycie innej przeglądarki albo innego adresu może trwale usunąć postęp lub sprawić, że nie będzie widoczny.</li>
-  <li>Udostępnianie poziomów i eksport statystyk działają w przeglądarce przez schowek, systemowe okno udostępniania tekstu albo pobranie pliku. Gra sama niczego nie wysyła.</li>
+  <li>Udostępnianie poziomów i eksport statystyk działają w przeglądarce przez schowek, systemowe okno udostępniania tekstu albo pobranie pliku. Gra sama ich nie wysyła.</li>
 </ul>
 
 <h3>Uprawnienia</h3>
@@ -182,7 +184,7 @@
 <p>You can delete the copy with “Delete cloud copy” in the game or in your Google Play Games profile and Google Account settings (details: <a href="usuwanie-danych/#en">Data deletion</a>). Without signing in to Google Play Games, no cloud copy is made.</p>
 
 <h3 id="server">Features that use our server</h3>
-<p>This section applies to Android versions of the game newer than 0.0.23 that connect to the AmpGrid server. Version 0.0.23 and older and the browser version send no game data to the server. The game works without the server; it is used only by the features described below. Data is encrypted in transit.</p>
+<p>This section applies to Android versions of the game newer than 0.0.23 that connect to the AmpGrid server. Version 0.0.23 and older send no game data to the server. The browser version uses only some of these features (see “Browser version”). The game works without the server; it is used only by the features described below. Data is encrypted in transit.</p>
 <p>With every request the game includes a random installation identifier, the game version and variant, the platform and the language. The identifier contains neither your name nor account data.</p>
 <h4>Reporting bugs and ideas</h4>
 <p>A report is created only when you fill in the form (Settings → “Report a bug or idea”, or the pause window) and tap “Send”. We receive:</p>
@@ -243,10 +245,12 @@
 <p>AmpGrid Web is the same game running in a web browser, also as an app added to your home screen. You download the game files from our server (currently a test version at ampgriddev.mikrus.dev). Once downloaded, the game runs in your browser and can work without internet access.</p>
 <ul>
   <li>Progress, profile, settings, custom levels and level statistics (the same data as in “What the game stores on your device”) are stored only in your browser's storage (IndexedDB), separately for each site address. The browser keeps the game files in its cache so that the game works offline.</li>
-  <li>The game does not send this data to our server or anywhere else. The browser version does not connect to Google Play Games and has no cloud copy, notifications or QR camera scanning.</li>
-  <li>Like any web server, the server you download the game files from may record technical connection data: IP address, time, requested file and browser type. It is used only to run and protect the server. We do not combine it with game data, because the game sends nothing to the server.</li>
+  <li>The game does not send this data unless you act. Versions newer than 0.0.24 connect to the AmpGrid server only when you open “Player levels” or send a report about a bug, an idea or a level (and when they retry a report that is waiting). The descriptions of bug and idea reports and player levels in the section on features that use our server then apply, except that a waiting report is kept in your browser storage and contains no device model, and the game sends no likes, completions, custom levels, statistics or results.</li>
+  <li>The browser version works as a guest, without an account. The server accepts a limited number of reports per day from a guest and, for that purpose, keeps the IP address and the random installation identifier in working memory for up to one day. The IP address is not stored in the database.</li>
+  <li>The browser version does not connect to Google Play Games and has no cloud copy, notifications or QR camera scanning.</li>
+  <li>Like any web server, the server you download the game files from may record technical connection data: IP address, time, requested file and browser type. It is used only to run and protect the server. We do not combine it with game data.</li>
   <li>You can delete the data with the “Delete all data” button in the game or by clearing site data in your browser settings. Clearing site data, removing the app from your home screen, or using a different browser or address may permanently delete your progress or make it unavailable.</li>
-  <li>In the browser, sharing levels and exporting statistics work through the clipboard, the system text sharing sheet or a file download. The game itself sends nothing.</li>
+  <li>In the browser, sharing levels and exporting statistics work through the clipboard, the system text sharing sheet or a file download. The game does not send them by itself.</li>
 </ul>
 
 <h3>Permissions</h3>
