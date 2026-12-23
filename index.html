@@ -27,7 +27,7 @@
 <p>Ta polityka dotyczy gry AmpGrid wydawanej przez BlackBoltShadow: aplikacji na Androida i wersji przeglądarkowej AmpGrid Web (sekcja „Wersja przeglądarkowa”).</p>
 
 <h3>Krótko</h3>
-<p>Gra działa offline, nie wymaga konta i nie ma reklam. Wersja 0.0.23 i starsze nie wysyłają nam żadnych danych. Nowsze wersje na Androida mogą łączyć się z naszym serwerem, gdy wyślesz zgłoszenie błędu lub pomysłu, zgodzisz się na anonimowe statystyki korzystasz z „Poziomów graczy”, publikujesz tam własny poziom albo dołączysz do „Ściany chwały” (sekcja <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>). Adres e-mail otrzymujemy tylko wtedy, gdy sam go podasz. Osobno działa kopia w chmurze: gdy jesteś zalogowany do Gier Google Play, gra zapisuje kopię Twojego profilu i postępu na Twoim koncie Gier Google Play (automatycznie, chyba że wyłączysz automatyczną kopię) i, na Twoje polecenie, przywraca ją.</p>
+<p>Gra działa offline, nie wymaga konta i nie ma reklam. Wersja 0.0.23 i starsze nie wysyłają nam żadnych danych. Nowsze wersje na Androida mogą łączyć się z naszym serwerem, gdy wyślesz zgłoszenie błędu lub pomysłu, zgodzisz się na anonimowe statystyki korzystasz z „Poziomów graczy”, publikujesz tam własny poziom albo dołączysz do „Ściany chwały” (sekcja <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>). W wersji przeglądarkowej możesz założyć dobrowolne <a href="#konto-web">konto</a> przez Google. Adres e-mail zapisujemy tylko wtedy, gdy sam go podasz w zgłoszeniu. Osobno działa kopia w chmurze: gdy jesteś zalogowany do Gier Google Play, gra zapisuje kopię Twojego profilu i postępu na Twoim koncie Gier Google Play (automatycznie, chyba że wyłączysz automatyczną kopię) i, na Twoje polecenie, przywraca ją.</p>
 
 <h3>Jakie dane zapisuje gra na urządzeniu</h3>
 <ul>
@@ -98,8 +98,8 @@
 
 <h3>Czego gra nie robi</h3>
 <ul>
-  <li>nie wymaga konta; logowanie do Gier Google Play jest dobrowolne i potrzebne tylko do kopii w chmurze,</li>
-  <li>nie wysyła do nas niczego poza danymi opisanymi w sekcjach „Funkcje korzystające z naszego serwera” i „Eksport statystyk poziomów”,</li>
+  <li>nie wymaga konta; logowanie do Gier Google Play (Android, kopia w chmurze) i konto w wersji przeglądarkowej są dobrowolne,</li>
+  <li>nie wysyła do nas niczego poza danymi opisanymi w sekcjach „Funkcje korzystające z naszego serwera”, „Wersja przeglądarkowa” i „Eksport statystyk poziomów”,</li>
   <li>nie wyświetla reklam,</li>
   <li>nie śledzi Cię, nie używa identyfikatorów reklamowych ani zewnętrznych usług analitycznych; własne anonimowe statystyki poziomów działają tylko za Twoją zgodą,</li>
   <li>nie oferuje zakupów w aplikacji,</li>
@@ -117,12 +117,26 @@
 <p>AmpGrid Web to ta sama gra uruchamiana w przeglądarce, także jako aplikacja dodana do ekranu głównego. Pliki gry pobierasz z naszego serwera (obecnie wersja testowa pod adresem ampgriddev.mikrus.dev). Po pobraniu gra działa w przeglądarce i może działać bez internetu.</p>
 <ul>
   <li>Postęp, profil, ustawienia, własne poziomy i statystyki poziomów (te same dane co w sekcji „Jakie dane zapisuje gra na urządzeniu”) gra zapisuje tylko w pamięci Twojej przeglądarki (IndexedDB), osobno dla każdego adresu strony. Pliki gry przeglądarka przechowuje w swojej pamięci podręcznej, żeby gra działała offline.</li>
-  <li>Bez Twojego działania gra nie wysyła tych danych. Wersje nowsze niż 0.0.24 łączą się z serwerem AmpGrid tylko wtedy, gdy otwierasz „Poziomy graczy” albo wysyłasz zgłoszenie błędu, pomysłu lub poziomu (oraz gdy ponawiają wysyłkę zgłoszenia, które czeka). Obowiązują wtedy opisy „Zgłaszanie błędów i pomysłów” i „Poziomy graczy” z sekcji <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>, z tą różnicą, że zgłoszenie czeka w pamięci przeglądarki, nie zawiera modelu urządzenia, a gra nie wysyła polubień, przejść, własnych poziomów, statystyk ani wyników.</li>
-  <li>Wersja przeglądarkowa działa jako gość, bez konta. Serwer przyjmuje od gościa ograniczoną liczbę zgłoszeń na dobę i w tym celu trzyma w pamięci roboczej, najdłużej dobę, adres IP i losowy identyfikator instalacji. Adres IP nie trafia do bazy.</li>
-  <li>Wersja przeglądarkowa nie łączy się z Grami Google Play i nie ma kopii w chmurze, powiadomień ani skanowania QR kamerą.</li>
+  <li>Bez Twojego działania gra nie wysyła tych danych. Wersje nowsze niż 0.0.25 przy starcie pytają serwer AmpGrid tylko o to, czy działa logowanie. Poza tym bez konta gra łączy się z nim, gdy otwierasz „Poziomy graczy” albo wysyłasz zgłoszenie błędu, pomysłu lub poziomu (oraz gdy ponawia wysyłkę zgłoszenia, które czeka). Obowiązują wtedy opisy „Zgłaszanie błędów i pomysłów” i „Poziomy graczy” z sekcji <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>, z tą różnicą, że zgłoszenie czeka w pamięci przeglądarki, nie zawiera modelu urządzenia, a bez konta gra nie wysyła polubień, przejść, własnych poziomów ani wyników. Wersja przeglądarkowa nie wysyła anonimowych statystyk.</li>
+  <li>Bez konta grasz jako gość. Serwer przyjmuje od gościa ograniczoną liczbę zgłoszeń na dobę i w tym celu trzyma w pamięci roboczej, najdłużej dobę, adres IP i losowy identyfikator instalacji. Adres IP nie trafia do bazy.</li>
+  <li>Konto jest dobrowolne; opisuje je część <a href="#konto-web">„Konto w wersji przeglądarkowej”</a>.</li>
+  <li>Wersja przeglądarkowa nie łączy się z Grami Google Play i nie ma powiadomień ani skanowania QR kamerą.</li>
   <li>Serwer, z którego pobierasz pliki gry, jak każdy serwer WWW może zapisywać techniczne dane połączenia: adres IP, czas, pobrany plik i rodzaj przeglądarki. Służą one tylko do działania i zabezpieczenia serwera. Nie łączymy ich z danymi z gry.</li>
-  <li>Dane usuniesz przyciskiem „Usuń wszystkie dane” w grze albo usuwając dane witryny w ustawieniach przeglądarki. Usunięcie danych witryny, odinstalowanie aplikacji z ekranu głównego lub użycie innej przeglądarki albo innego adresu może trwale usunąć postęp lub sprawić, że nie będzie widoczny.</li>
+  <li>Dane z przeglądarki usuniesz przyciskiem „Usuń wszystkie dane” w grze albo usuwając dane witryny w ustawieniach przeglądarki. Usunięcie danych witryny, odinstalowanie aplikacji z ekranu głównego lub użycie innej przeglądarki albo innego adresu może trwale usunąć postęp lub sprawić, że nie będzie widoczny, chyba że masz kopię postępu na koncie.</li>
   <li>Udostępnianie poziomów i eksport statystyk działają w przeglądarce przez schowek, systemowe okno udostępniania tekstu albo pobranie pliku. Gra sama ich nie wysyła.</li>
+</ul>
+
+<h4 id="konto-web">Konto w wersji przeglądarkowej</h4>
+<p>W wersjach przeglądarkowych nowszych niż 0.0.25 możesz zalogować się kontem Google. Konto pozwala polubić i opublikować poziom, dołączyć do „Ściany chwały” i zapisać kopię postępu. Bez niego możesz dalej grać. Aplikacja na Androida nie ma tych kont.</p>
+<ul>
+  <li>Logujesz się na stronie Google, która przetwarza dane zgodnie ze swoją <a href="https://policies.google.com/privacy">Polityką prywatności</a>. Google przekazuje nam potwierdzenie logowania z numerem konta i adresem e-mail. Zapisujemy tylko skrót numeru konta. Adresu e-mail nie zapisujemy ani nie używamy.</li>
+  <li>Na serwerze zapisujemy też losowy numer konta w grze, datę założenia i ostatniego użycia, nazwy zalogowanych przeglądarek (np. „Safari, iPhone”) z datą użycia oraz skróty kluczy logowania. Logowanie wygasa po 90 dniach bez użycia. Klucz logowania jest w pamięci przeglądarki, a na czas samego logowania serwer ustawia jedno niezbędne ciasteczko, ważne najwyżej 15 minut.</li>
+  <li>Po zalogowaniu numer konta zastępuje identyfikator instalacji. Polubienia, przejścia, publikowane poziomy i wpisy na „Ścianie chwały” są powiązane z kontem i obowiązują opisy z sekcji <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>. Na ścianę trafiasz tylko po osobnym „Dołącz”.</li>
+  <li>Kopia postępu powstaje tylko, gdy ją włączysz. Zawiera profil gracza, postęp, monety, ekstrasy, ustawienia, własne poziomy, klucze autora, nazwę przeglądarki i datę. Leży na naszym serwerze; inni gracze jej nie widzą. Wyłączysz ją i usuniesz w Ustawieniach → Konto.</li>
+  <li>Konto usuniesz w Ustawieniach → Konto → „Usuń konto”. Usuwa to konto, polubienia, wpisy na ścianie, zgłoszenia i kopię postępu. Opublikowane poziomy usuniesz, zaznaczając „Usuń też moje poziomy”; inaczej zostają w galerii bez podpisu i bez związku z kontem. Konto nieużywane przez 12 miesięcy serwer usuwa sam, też zostawiając poziomy bez podpisu. „Usuń wszystkie dane” wypisuje ze ściany i wylogowuje, ale nie usuwa konta.</li>
+  <li>Jeśli zablokujemy konto za łamanie zasad, zostaje w bazie, żeby nie można było zalogować się ponownie, najdłużej 12 miesięcy od ostatniego użycia.</li>
+  <li>Konto i jego funkcje przetwarzamy, żeby zrealizować to, o co prosisz. Kopię postępu i wpisy na ścianie przetwarzamy na podstawie zgody, którą możesz wycofać.</li>
+  <li>Jeśli nie masz 16 lat, zapytaj rodzica lub opiekuna, zanim się zalogujesz.</li>
 </ul>
 
 <h3>Uprawnienia</h3>
@@ -155,7 +169,7 @@
 <p>This policy applies to the AmpGrid game published by BlackBoltShadow: the Android app and the AmpGrid Web browser version (see “Browser version”).</p>
 
 <h3>In short</h3>
-<p>The game works offline, needs no account and has no ads. Version 0.0.23 and older send us no data. Newer Android versions may connect to our server when you send a bug report or idea, agree to anonymous statistics, use player levels, publish your own level there or join the Wall of Fame (see <a href="#server">“Features that use our server”</a>). We receive your email address only if you give it to us. The cloud copy is separate: while you are signed in to Google Play Games, the game saves a copy of your profile and progress to your Google Play Games account (automatically, unless you turn automatic copy off) and restores it when you ask.</p>
+<p>The game works offline, needs no account and has no ads. Version 0.0.23 and older send us no data. Newer Android versions may connect to our server when you send a bug report or idea, agree to anonymous statistics, use player levels, publish your own level there or join the Wall of Fame (see <a href="#server">“Features that use our server”</a>). In the browser version you can create an optional <a href="#web-account">account</a> through Google. We store your email address only if you enter it in a report. The cloud copy is separate: while you are signed in to Google Play Games, the game saves a copy of your profile and progress to your Google Play Games account (automatically, unless you turn automatic copy off) and restores it when you ask.</p>
 
 <h3>What the game stores on your device</h3>
 <ul>
@@ -226,8 +240,8 @@
 
 <h3>What the game does not do</h3>
 <ul>
-  <li>no account required; signing in to Google Play Games is optional and only needed for the cloud copy,</li>
-  <li>sends us nothing beyond the data described in “Features that use our server” and “Exporting level statistics”,</li>
+  <li>no account required; signing in to Google Play Games (Android, cloud copy) and the browser version account are optional,</li>
+  <li>sends us nothing beyond the data described in “Features that use our server”, “Browser version” and “Exporting level statistics”,</li>
   <li>no ads,</li>
   <li>no tracking, advertising identifiers or third-party analytics; our own anonymous level statistics work only with your consent,</li>
   <li>no in-app purchases,</li>
@@ -245,12 +259,26 @@
 <p>AmpGrid Web is the same game running in a web browser, also as an app added to your home screen. You download the game files from our server (currently a test version at ampgriddev.mikrus.dev). Once downloaded, the game runs in your browser and can work without internet access.</p>
 <ul>
   <li>Progress, profile, settings, custom levels and level statistics (the same data as in “What the game stores on your device”) are stored only in your browser's storage (IndexedDB), separately for each site address. The browser keeps the game files in its cache so that the game works offline.</li>
-  <li>The game does not send this data unless you act. Versions newer than 0.0.24 connect to the AmpGrid server only when you open “Player levels” or send a report about a bug, an idea or a level (and when they retry a report that is waiting). The descriptions of bug and idea reports and player levels in the section on features that use our server then apply, except that a waiting report is kept in your browser storage and contains no device model, and the game sends no likes, completions, custom levels, statistics or results.</li>
-  <li>The browser version works as a guest, without an account. The server accepts a limited number of reports per day from a guest and, for that purpose, keeps the IP address and the random installation identifier in working memory for up to one day. The IP address is not stored in the database.</li>
-  <li>The browser version does not connect to Google Play Games and has no cloud copy, notifications or QR camera scanning.</li>
+  <li>The game does not send this data unless you act. At start, versions newer than 0.0.25 only ask the AmpGrid server whether sign-in is available. Other than that, without an account the game connects to it when you open “Player levels” or send a report about a bug, an idea or a level (and when it retries a report that is waiting). The descriptions of bug and idea reports and player levels in the section on features that use our server then apply, except that a waiting report is kept in your browser storage and contains no device model, and without an account the game sends no likes, completions, custom levels or results. The browser version sends no anonymous statistics.</li>
+  <li>Without an account you play as a guest. The server accepts a limited number of reports per day from a guest and, for that purpose, keeps the IP address and the random installation identifier in working memory for up to one day. The IP address is not stored in the database.</li>
+  <li>An account is optional; see <a href="#web-account">“Account in the browser version”</a>.</li>
+  <li>The browser version does not connect to Google Play Games and has no notifications or QR camera scanning.</li>
   <li>Like any web server, the server you download the game files from may record technical connection data: IP address, time, requested file and browser type. It is used only to run and protect the server. We do not combine it with game data.</li>
-  <li>You can delete the data with the “Delete all data” button in the game or by clearing site data in your browser settings. Clearing site data, removing the app from your home screen, or using a different browser or address may permanently delete your progress or make it unavailable.</li>
+  <li>You can delete the data in your browser with the “Delete all data” button in the game or by clearing site data in your browser settings. Clearing site data, removing the app from your home screen, or using a different browser or address may permanently delete your progress or make it unavailable, unless you have a progress copy on your account.</li>
   <li>In the browser, sharing levels and exporting statistics work through the clipboard, the system text sharing sheet or a file download. The game does not send them by itself.</li>
+</ul>
+
+<h4 id="web-account">Account in the browser version</h4>
+<p>In browser versions newer than 0.0.25 you can sign in with a Google account. The account lets you like and publish levels, join the Wall of Fame and save a copy of your progress. You can keep playing without it. The Android app does not have these accounts.</p>
+<ul>
+  <li>You sign in on Google's page; Google processes data under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. Google sends us a sign-in confirmation with your account number and email address. We store only a hash of the account number. We do not store or use the email address.</li>
+  <li>The server also stores a random in-game account number, the dates of creation and last use, the names of signed-in browsers (e.g. “Safari, iPhone”) with the date of use, and hashes of the sign-in keys. A sign-in expires after 90 days without use. The sign-in key is kept in your browser storage, and during sign-in itself the server sets one strictly necessary cookie valid for up to 15 minutes.</li>
+  <li>Once you sign in, the account number replaces the installation identifier. Likes, completions, published levels and Wall of Fame entries are linked to the account, and the descriptions in the section on features that use our server apply. You appear on the Wall of Fame only after you separately tap “Join”.</li>
+  <li>A progress copy is made only if you turn it on. It contains your player profile, progress, coins, extras, settings, custom levels, author keys, browser name and date. It is kept on our server; other players cannot see it. You can turn it off and delete it in Settings → Account.</li>
+  <li>To delete the account, use Settings → Account → “Delete account”. This deletes the account, likes, Wall of Fame entries, reports and the progress copy. To delete your published levels too, tick “Delete my levels too”; otherwise they stay in the gallery without your name and without any link to the account. The server deletes an account unused for 12 months by itself, also leaving the levels without a name. “Delete all data” removes you from the Wall of Fame and signs you out, but does not delete the account.</li>
+  <li>If we block an account for breaking the rules, it stays in the database to prevent signing in again, for no longer than 12 months from its last use.</li>
+  <li>We process the account and its features to do what you ask for. We process the progress copy and Wall of Fame entries based on your consent, which you can withdraw.</li>
+  <li>If you are under 16, ask a parent or guardian before you sign in.</li>
 </ul>
 
 <h3>Permissions</h3>
