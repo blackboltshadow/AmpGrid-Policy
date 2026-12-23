@@ -27,7 +27,7 @@
 <p>Ta polityka dotyczy gry AmpGrid wydawanej przez BlackBoltShadow: aplikacji na Androida i wersji przeglądarkowej AmpGrid Web (sekcja „Wersja przeglądarkowa”).</p>
 
 <h3>Krótko</h3>
-<p>Gra działa offline, nie wymaga konta i nie ma reklam. Wersja 0.0.23 i starsze nie wysyłają nam żadnych danych. Nowsze wersje na Androida mogą łączyć się z naszym serwerem, gdy wyślesz zgłoszenie błędu lub pomysłu, zgodzisz się na anonimowe statystyki albo korzystasz z „Poziomów graczy” lub publikujesz tam własny poziom (sekcja <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>). Adres e-mail otrzymujemy tylko wtedy, gdy sam go podasz. Osobno działa kopia w chmurze: gdy jesteś zalogowany do Gier Google Play, gra zapisuje kopię Twojego profilu i postępu na Twoim koncie Gier Google Play (automatycznie, chyba że wyłączysz automatyczną kopię) i, na Twoje polecenie, przywraca ją.</p>
+<p>Gra działa offline, nie wymaga konta i nie ma reklam. Wersja 0.0.23 i starsze nie wysyłają nam żadnych danych. Nowsze wersje na Androida mogą łączyć się z naszym serwerem, gdy wyślesz zgłoszenie błędu lub pomysłu, zgodzisz się na anonimowe statystyki korzystasz z „Poziomów graczy”, publikujesz tam własny poziom albo dołączysz do „Ściany chwały” (sekcja <a href="#serwer">„Funkcje korzystające z naszego serwera”</a>). Adres e-mail otrzymujemy tylko wtedy, gdy sam go podasz. Osobno działa kopia w chmurze: gdy jesteś zalogowany do Gier Google Play, gra zapisuje kopię Twojego profilu i postępu na Twoim koncie Gier Google Play (automatycznie, chyba że wyłączysz automatyczną kopię) i, na Twoje polecenie, przywraca ją.</p>
 
 <h3>Jakie dane zapisuje gra na urządzeniu</h3>
 <ul>
@@ -73,12 +73,21 @@
 <h4>Poziomy graczy</h4>
 <p>Gdy otwierasz „Poziomy graczy”, gra wysyła wyszukiwany tekst i wybrane filtry, żeby pokazać listę. Przy pobraniu poziomu, polubieniu, pierwszym przejściu i zgłoszeniu poziomu (z wybranym powodem) serwer zapisuje tę czynność z identyfikatorem instalacji i datą, żeby liczniki były poprawne. Galeria pokazuje innym graczom tylko sumy.</p>
 <p>Własny poziom trafia do galerii tylko wtedy, gdy wybierzesz „Opublikuj w galerii” i potwierdzisz to w oknie. Wysyłamy wtedy planszę, nazwę poziomu, Twój podpis (nazwę gracza), tytuł, Twoje rozwiązanie i najlepszy czas. Te dane są publiczne: poziom z podpisem widzą wszyscy gracze i mogą go pobrać razem z rozwiązaniem zapisanym w kodzie poziomu. Nie używaj w nazwie ani podpisie danych, których nie chcesz ujawniać. Serwer zapisuje też datę, identyfikator instalacji i skrót losowego klucza autora. Klucz zostaje w grze i w kopii w chmurze i pozwala Ci usunąć poziom z galerii. Poziom jest w galerii, dopóki go nie usuniesz: w oknie poziomu we „Własnych poziomach”, w „Poziomach graczy” albo polem „Usuń też moje poziomy z galerii” w „Usuń wszystkie dane”. Kopie pobrane wcześniej przez innych graczy zostają na ich telefonach.</p>
+<h4>Ściana chwały</h4>
+<p>„Ściana chwały” to publiczne rankingi graczy. Trafiasz na nią tylko wtedy, gdy na ekranie „Dołącz do ściany” naciśniesz „Dołącz”. Wcześniej gra nie wysyła na ścianę niczego; Twoje wyniki czekają tylko na telefonie. Po dołączeniu wysyłamy:</p>
+<ul>
+  <li>nazwę gracza, awatar i tytuł,</li>
+  <li>najlepsze wyniki „Poziomu dnia” i trybu „Na czas” z zapisem ruchów i czasem, także te osiągnięte przed dołączeniem, które gra ma jeszcze na telefonie,</li>
+  <li>gwiazdki z ukończonych poziomów kampanii (bez kampanii „Mały rezystor”).</li>
+</ul>
+<p>Zapisem ruchów serwer sprawdza wynik i po sprawdzeniu go nie zachowuje. Inni gracze na ścianie widzą Twoją nazwę, awatar, tytuł, miejsca i wyniki, a jeśli publikujesz poziomy w galerii, także ich liczbę i sumę polubień. Nie używaj w nazwie gracza imienia i nazwiska ani innych danych, których nie chcesz ujawniać. Serwer zapisuje też identyfikator instalacji, datę dołączenia i ostatniej wysyłki; innym graczom ich nie pokazuje. Gracz może zgłosić nazwę innego gracza: zapisujemy wtedy powód, datę i identyfikator zgłaszającego. O zgłoszeniu możemy dostać powiadomienie tymi samymi usługami, co o zgłoszeniu błędu. Możemy ukryć gracza albo usunąć jego wynik.</p>
+<p>Wypiszesz się w Ustawieniach → Dane i prywatność → Ściana chwały („Wypisz mnie i usuń wpisy”). Wypisanie i „Usuń wszystkie dane” usuwają wpisy z serwera, a bez internetu po najbliższym połączeniu. Jeśli gra przez 12 miesięcy nie wyśle nowych wyników, serwer usuwa wpisy automatycznie.</p>
 <h4>Sprawdzenie aplikacji (Google Play Integrity)</h4>
 <p>Żeby chronić serwer przed nadużyciami, gra prosi usługę Google Play Integrity o potwierdzenie, że to oryginalna aplikacja na zwykłym urządzeniu, i przekazuje wynik naszemu serwerowi, który sprawdza go w Google. Google przetwarza przy tym informacje o aplikacji i urządzeniu zgodnie ze swoją <a href="https://policies.google.com/privacy">Polityką prywatności</a>. Serwer wydaje potem klucz ważny 24 godziny i przechowuje tylko jego skrót z identyfikatorem instalacji.</p>
 <h4>Przechowywanie, podstawa i Twoje prawa</h4>
 <ul>
-  <li>Dane leżą na serwerze wynajmowanym u dostawcy hostingu. Nie sprzedajemy ich i nie używamy do reklam. Serwer używa adresu IP do ograniczania liczby żądań i ochrony przed nadużyciami; nie zapisujemy go przy zgłoszeniach ani statystykach. Serwer WWW i dostawca hostingu mogą zapisywać techniczne dane połączeń.</li>
-  <li>Statystyki przetwarzamy na podstawie Twojej zgody. Zgłoszenia i dane galerii przetwarzamy, żeby obsłużyć działanie, o które prosisz, oraz ulepszać i zabezpieczać grę (nasz uzasadniony interes).</li>
+  <li>Dane leżą na serwerze wynajmowanym u dostawcy hostingu. Nie sprzedajemy ich i nie używamy do reklam. Serwer używa adresu IP do ograniczania liczby żądań i ochrony przed nadużyciami; nie zapisujemy go przy zgłoszeniach, statystykach ani wpisach „Ściany chwały”. Serwer WWW i dostawca hostingu mogą zapisywać techniczne dane połączeń.</li>
+  <li>Statystyki i wpisy na „Ścianie chwały” przetwarzamy na podstawie Twojej zgody, którą możesz w każdej chwili wycofać. Zgłoszenia i dane galerii przetwarzamy, żeby obsłużyć działanie, o które prosisz, oraz ulepszać i zabezpieczać grę (nasz uzasadniony interes).</li>
   <li>Zgłoszenia błędów i pomysłów serwer usuwa automatycznie 12 miesięcy po otrzymaniu; wcześniej usuwamy je na Twoją prośbę. Otrzymane powiadomienie o zgłoszeniu (np. e-mail) może zostać w naszej skrzynce dłużej; na prośbę usuniemy także je. Opublikowane poziomy zostają w galerii, dopóki ich nie usuniesz albo my ich nie usuniemy. Pozostałe dane galerii nie mają stałego terminu: usuwamy je, gdy przestają być potrzebne albo na Twoją prośbę. Usunięte dane mogą pozostać w kopiach zapasowych bazy, dopóki nie zastąpią ich nowsze; kopia powstaje co noc, a trzymamy 14 ostatnich.</li>
   <li>Możesz poprosić o dostęp do swoich danych, ich poprawienie, usunięcie albo ograniczenie przetwarzania, a także wnieść sprzeciw. Jak to zrobić: <a href="usuwanie-danych/#serwer">Usuwanie danych</a>. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</li>
 </ul>
@@ -121,7 +130,7 @@
 <p>Wybór obrazu z QR odbywa się w systemowym oknie wyboru zdjęć i nie wymaga dostępu do całej galerii.</p>
 
 <h3>Dzieci</h3>
-<p>Gra nie prosi o wiek i nie wymaga podawania danych osobowych. Adres e-mail w zgłoszeniu jest dobrowolny; dziecko powinno podać go tylko za zgodą rodzica lub opiekuna. Jeśli dziecko przekazało nam dane bez takiej zgody, usuniemy je na prośbę opiekuna. Logowanie do Gier Google Play i kopia w chmurze podlegają zasadom Google dotyczącym kont, w tym kont dzieci.</p>
+<p>Gra nie prosi o wiek i nie wymaga podawania danych osobowych. Adres e-mail w zgłoszeniu jest dobrowolny; dziecko powinno podać go tylko za zgodą rodzica lub opiekuna. Dziecko powinno też zapytać rodzica lub opiekuna, zanim dołączy do „Ściany chwały” albo opublikuje poziom; gra przypomina o tym na ekranie dołączania do ściany. Jeśli dziecko przekazało nam dane bez takiej zgody, usuniemy je na prośbę opiekuna. Logowanie do Gier Google Play i kopia w chmurze podlegają zasadom Google dotyczącym kont, w tym kont dzieci.</p>
 
 <h3>Sklep Google Play</h3>
 <p>Pobranie gry przez Google Play podlega zasadom prywatności Google. Dane, które Google zbiera w związku ze sklepem, nie trafiają do nas przez grę.</p>
@@ -140,7 +149,7 @@
 <p>This policy applies to the AmpGrid game published by BlackBoltShadow: the Android app and the AmpGrid Web browser version (see “Browser version”).</p>
 
 <h3>In short</h3>
-<p>The game works offline, needs no account and has no ads. Version 0.0.23 and older send us no data. Newer Android versions may connect to our server when you send a bug report or idea, agree to anonymous statistics or use player levels or publish your own level there (see <a href="#server">“Features that use our server”</a>). We receive your email address only if you give it to us. The cloud copy is separate: while you are signed in to Google Play Games, the game saves a copy of your profile and progress to your Google Play Games account (automatically, unless you turn automatic copy off) and restores it when you ask.</p>
+<p>The game works offline, needs no account and has no ads. Version 0.0.23 and older send us no data. Newer Android versions may connect to our server when you send a bug report or idea, agree to anonymous statistics, use player levels, publish your own level there or join the Wall of Fame (see <a href="#server">“Features that use our server”</a>). We receive your email address only if you give it to us. The cloud copy is separate: while you are signed in to Google Play Games, the game saves a copy of your profile and progress to your Google Play Games account (automatically, unless you turn automatic copy off) and restores it when you ask.</p>
 
 <h3>What the game stores on your device</h3>
 <ul>
@@ -186,12 +195,21 @@
 <h4>Player levels</h4>
 <p>When you open the player levels screen, the game sends your search text and chosen filters to show the list. When you download, like, first complete or report a level (with the reason you choose), the server stores that action with the installation identifier and date so that the counters are correct. Other players see only the totals.</p>
 <p>Your own level is added to the gallery only when you choose “Publish to gallery” and confirm it. We then send the board, level name, your signature (player name), title, your solution and best time. This data is public: all players can see the level with your signature and download it together with the solution stored in the level code. Do not use a name or signature that contains anything you want to keep private. The server also stores the date, the installation identifier and a hash of a random author key. The key stays in the game and in the cloud copy and lets you remove the level from the gallery. The level stays in the gallery until you remove it: in the level window in your own levels, in player levels, or with “Also remove my gallery levels” in “Delete all data”. Copies other players downloaded earlier stay on their phones.</p>
+<h4>Wall of Fame</h4>
+<p>The Wall of Fame is a set of public player rankings. You appear on it only if you tap “Join” on the “Join the wall” screen. Before that the game sends nothing to the wall; your results wait only on your phone. Once you join, we send:</p>
+<ul>
+  <li>your player name, avatar and title,</li>
+  <li>your best level of the day and “Time attack” results with the recorded moves and time, including results from before you joined that the game still has on your phone,</li>
+  <li>stars from the campaign levels you completed (except the “Little Resistor” campaign).</li>
+</ul>
+<p>The server uses the recorded moves to check the result and does not keep them afterwards. Other players on the wall see your name, avatar, title, places and results and, if you publish levels in the gallery, their number and total likes. Do not use your real full name or anything else you want to keep private as your player name. The server also stores the installation identifier and the dates you joined and last sent results; other players do not see them. A player can report another player's name: we then store the reason, the date and the reporter's identifier. We may be notified of it through the same services as for bug reports. We may hide a player or delete a result.</p>
+<p>You can leave in Settings → Data and privacy → Wall of Fame (“Leave and delete my entries”). Leaving and “Delete all data” delete your entries from the server, or at the next connection if you are offline. If the game sends no new results for 12 months, the server deletes the entries automatically.</p>
 <h4>App check (Google Play Integrity)</h4>
 <p>To protect the server from abuse, the game asks Google Play Integrity to confirm that it is the genuine app on a regular device and passes the result to our server, which verifies it with Google. Google processes information about the app and device under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. The server then issues a key valid for 24 hours and stores only its hash with the installation identifier.</p>
 <h4>Storage, legal basis and your rights</h4>
 <ul>
-  <li>The data is kept on a server rented from a hosting provider. We do not sell it or use it for advertising. The server uses your IP address to limit the number of requests and prevent abuse; we do not store it with reports or statistics. The web server and the hosting provider may record technical connection data.</li>
-  <li>We process statistics on the basis of your consent. We process reports and player level data to carry out the action you request and to improve and protect the game (our legitimate interest).</li>
+  <li>The data is kept on a server rented from a hosting provider. We do not sell it or use it for advertising. The server uses your IP address to limit the number of requests and prevent abuse; we do not store it with reports, statistics or Wall of Fame entries. The web server and the hosting provider may record technical connection data.</li>
+  <li>We process statistics and Wall of Fame entries on the basis of your consent, which you can withdraw at any time. We process reports and player level data to carry out the action you request and to improve and protect the game (our legitimate interest).</li>
   <li>The server automatically deletes bug reports and ideas 12 months after receiving them; we delete them earlier at your request. A notification we received about a report (such as an email) may stay in our mailbox longer; we will delete it too at your request. Published levels stay in the gallery until you or we remove them. Other player level data has no fixed period: we delete it when it is no longer needed or at your request. Deleted data may remain in database backups until newer ones replace them; a backup is made every night and we keep the latest 14.</li>
   <li>You can ask for access to your data, its correction, deletion or restriction of processing, and you can object to processing. How to do it: <a href="usuwanie-danych/#server">Data deletion</a>. You can also lodge a complaint with your data protection authority (in Poland: the President of the Personal Data Protection Office, UODO).</li>
 </ul>
@@ -234,7 +252,7 @@
 <p>Picking a QR image uses the system photo picker and does not require access to your whole gallery.</p>
 
 <h3>Children</h3>
-<p>The game does not ask for age and does not require personal data. The email address in a report is optional; a child should give it only with the consent of a parent or guardian. If a child has given us data without such consent, we will delete it at the guardian’s request. Google Play Games sign-in and the cloud copy are subject to Google’s rules for accounts, including children’s accounts.</p>
+<p>The game does not ask for age and does not require personal data. The email address in a report is optional; a child should give it only with the consent of a parent or guardian. A child should also ask a parent or guardian before joining the Wall of Fame or publishing a level; the game reminds about this on the screen for joining the wall. If a child has given us data without such consent, we will delete it at the guardian’s request. Google Play Games sign-in and the cloud copy are subject to Google’s rules for accounts, including children’s accounts.</p>
 
 <h3>Google Play</h3>
 <p>Downloading the game from Google Play is subject to Google's privacy policy. Data Google collects in connection with the store does not reach us through the game.</p>
